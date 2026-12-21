@@ -1,5 +1,16 @@
 # Changelog
 
+## Release (2026-12-21)
+
+* eslint-plugin-ember 13.11.14 (patch)
+
+#### :bug: Bug Fix
+* `eslint-plugin-ember`
+  * [#2934](https://github.com/ember-cli/eslint-plugin-ember/pull/2934) fix(template-no-inline-linkto): keep the link text a string when it is not plain text ([@bardrop](https://github.com/bardrop))
+
+#### Committers: 1
+- bardrop ([@bardrop](https://github.com/bardrop))
+
 ## Release (2026-12-14)
 
 * eslint-plugin-ember 13.11.13 (patch)
